@@ -1,0 +1,9 @@
+Flask>=2.2,<3.1
+Flask-Bcrypt>=1.0
+Flask-Login>=0.6
+Flask-SQLAlchemy>=3.0
+Flask-WTF>=1.1
+WTForms>=3.0
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.0
